@@ -21,6 +21,9 @@ Start writing a Developers' Guide:  https://github.com/rbeezer/mathbook/issues/1
 
 Get PreTeXt working in TeXShop
 
+### Event horizon
+
+Finish the MathbookXML to PreTeXt renaming, and move the repository to the PreTeXtBook organization.
 
 ## Core features
 
@@ -39,9 +42,17 @@ Make knowls more accessible  https://github.com/rbeezer/mathbook/issues/1024
 
 ### High priority
 
-Enable more features in the Instructor version.
+Better student interface for reading questions.
+
+Enable more features in the Instructor version (such as permalinks on everything).
+
+Set up some instructors to use reading questions in the Fall semester.  (Rob report on his experience and list feature requests.)
 
 ### Next level
+
+Answering fill-in-the-blank directly in the HTML version.
+
+Instructor give feedback to reading questions
 
 Refactor pretext.js and more sensibly organize the various Javascript files.
 
