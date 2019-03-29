@@ -25,6 +25,7 @@ Get PreTeXt working in TeXShop
 
 Finish the MathbookXML to PreTeXt renaming, and move the repository to the PreTeXtBook organization.
 
+
 ## Core features
 
 ### High priority
@@ -36,6 +37,8 @@ Develop and document the process of declaring an annual edition.  Then have a mo
 ### Next level
 
 Make knowls more accessible  https://github.com/rbeezer/mathbook/issues/1024
+
+Allow AsciiMath in document source.
 
 
 ## Javascript
