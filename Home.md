@@ -4,15 +4,14 @@ A partially ordered list of planned enhancements, intended as a guide to the dev
 
 Within the subheadings of "High priority" and "Next level", the individual items are unordered.
 
-The subheading "Event horizon" means that, given the currently available resources, it is unlikely those features will ever be implemented, due to the rate of arrival of higher priority requests.  More development resource can move the event horizon.
+The subheading "Event horizon" means that, given the currently available resources, it is unlikely those features will ever be implemented, due to the rate of arrival of higher priority requests.  The event horizon will move if more development resources become available.
+
 
 ## Community
 
 ### High priority
 
-The "Gallery" of PreTeXt examples is difficult to maintain, so there will be a new approach:  every publisher will be responsible for maintaining the information about their book(s).
-
- Go to https://github.com/PreTeXtBook/pretext-projects and follow the instructions in the README.
+The "Gallery" of PreTeXt examples is difficult to maintain, so there will be a new approach:  every publisher will be responsible for maintaining the information about their book(s).  Go to https://github.com/PreTeXtBook/pretext-projects and follow the instructions in the README.
 
 Make a Showcase Document that illustrates features, good source markup, etc.  https://github.com/rbeezer/mathbook/issues/960
 
@@ -21,6 +20,7 @@ Make a Showcase Document that illustrates features, good source markup, etc.  ht
 Start writing a Developers' Guide:  https://github.com/rbeezer/mathbook/issues/1002
 
 Get PreTeXt working in TeXShop
+
 
 ## Core features
 
@@ -58,4 +58,6 @@ Finish refactoring the CSS.  Then write a brief guide for those who want to crea
 
 Put back the missing colors, and make it easy to select the color scheme.
 
-###  Make new style options for HTML (requires previous item).
+###  Next level
+
+Make new style options for HTML (requires previous item).
