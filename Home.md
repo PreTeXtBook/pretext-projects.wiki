@@ -15,6 +15,8 @@ The "Gallery" of PreTeXt examples is difficult to maintain, so there will be a n
 
 Make a Showcase Document that illustrates features, good source markup, etc.  https://github.com/rbeezer/mathbook/issues/960
 
+Turnkey script for producing the skeleton of a new project.
+
 Have some authors write Instructor Guides, and figure out if/how to integrate with the instructor version.  Asides in the margin?
 
 ### Next level
