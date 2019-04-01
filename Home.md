@@ -11,7 +11,7 @@ The subheading "Event horizon" means that, given the currently available resourc
 
 ### High priority
 
-The "Gallery" of PreTeXt examples is difficult to maintain, so there will be a new approach:  every publisher will be responsible for maintaining the information about their book(s).  Go to https://github.com/PreTeXtBook/pretext-projects and follow the instructions in the README.
+The "Gallery" of PreTeXt examples is difficult to maintain, so there will be a new approach:  every publisher will be responsible for maintaining the information about their book(s).
 
 Make a Showcase Document that illustrates features, good source markup, etc.  https://github.com/rbeezer/mathbook/issues/960
 
@@ -23,7 +23,9 @@ Have some authors write Instructor Guides, and figure out if/how to integrate wi
 
 Start writing a Developers' Guide:  https://github.com/rbeezer/mathbook/issues/1002
 
-Get PreTeXt working in TeXShop
+LaTeX styling options and documentation for how to use them.
+
+Get PreTeXt working in TeXShop.
 
 ### Event horizon
 
