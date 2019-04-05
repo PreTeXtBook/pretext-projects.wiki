@@ -13,7 +13,8 @@ The subheading "Event horizon" means that, given the currently available resourc
 
 The "Gallery" of PreTeXt examples is difficult to maintain, so there will be a new approach:  every publisher will be responsible for maintaining the information about their book(s).
 
-Make a Showcase Document that illustrates features, good source markup, etc.  https://github.com/rbeezer/mathbook/issues/960
+Make a Showcase Document that illustrates features, good source markup, etc.  Describe d in this issue: https://github.com/rbeezer/mathbook/issues/960 , and work has started:
+https://github.com/rbeezer/mathbook/tree/dev/examples/showcase
 
 Turnkey script for producing the skeleton of a new project.
 
@@ -31,6 +32,9 @@ Get PreTeXt working in TeXShop.
 
 Finish the MathbookXML to PreTeXt renaming, and move the repository to the PreTeXtBook organization.
 
+Introduce new useful environments.  "Worksheet" could use more attention.
+If "syllabus" or "conference" existed, then some people would use those.
+Surely there are other examples.
 
 ## Core features
 
