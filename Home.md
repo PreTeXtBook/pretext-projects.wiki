@@ -18,7 +18,7 @@ https://github.com/rbeezer/mathbook/tree/dev/examples/showcase
 
 Turnkey script for producing the skeleton of a new project.
 
-Have some authors write Instructor Guides, and figure out if/how to integrate with the instructor version.  Asides in the margin?
+Have some authors write Instructor Guides, and figure out if/how to integrate with the instructor version.  Asides in the margin?  Also write a generic Instructor Guide that explains how to use the features common to most PreTeXt textbooks.
 
 ### Next level
 
