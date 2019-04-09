@@ -16,7 +16,7 @@ The "Gallery" of PreTeXt examples is difficult to maintain, so there will be a n
 Make a Showcase Document that illustrates features, good source markup, etc.  Described in this issue: https://github.com/rbeezer/mathbook/issues/960 , and work has started:
 https://github.com/rbeezer/mathbook/tree/dev/examples/showcase
 
-Turnkey script for producing the skeleton of a new project.
+Make a turnkey script for producing the skeleton of a new project. Perhaps something that asks you for a project name, your name and info, chapter names, section names, and a copyright blurb. And then it makes all the files for such a project with open and close tags in places, and has already filled out other things like xml:id's for the chapters and so on. 
 
 Have some authors write Instructor Guides, and figure out if/how to integrate with the instructor version.  Asides in the margin?  Also write a generic Instructor Guide that explains how to use the features common to most PreTeXt textbooks.
 
