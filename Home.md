@@ -50,6 +50,9 @@ Make knowls more accessible  https://github.com/rbeezer/mathbook/issues/1024
 
 Allow AsciiMath in document source.
 
+### Event horizon
+
+Determine proper markup for bibliographic entries, and then implement it.
 
 ## Javascript
 
