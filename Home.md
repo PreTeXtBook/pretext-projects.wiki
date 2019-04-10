@@ -53,6 +53,7 @@ Allow AsciiMath in document source.
 ### Event horizon
 
 Determine proper markup for bibliographic entries, and then implement it.
+(Step 1: propose a set of tags.  Step 2: someone (maybe someone else) writes the XSL.)
 
 ## Javascript
 
