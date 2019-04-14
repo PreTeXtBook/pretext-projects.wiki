@@ -44,6 +44,9 @@ Allow linked Sage cells in knowls  https://github.com/rbeezer/mathbook/issues/98
 
 Develop and document the process of declaring an annual edition.  Then have a mode where the XSL outputs HTML with tags that show changes between editions.
 
+Have WeBWorK (and GeoGebra and other applications) static and then loaded as needed.
+(Important because of server and browser load.)
+
 ### Next level
 
 Make knowls more accessible  https://github.com/rbeezer/mathbook/issues/1024
