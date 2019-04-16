@@ -79,6 +79,8 @@ Refactor pretext.js and more sensibly organize the various Javascript files.
 
 Allow expanding and collapsing in the TOC.
 
+Enable drawing on the HTML, to answer questions like "draw the derivative of this function".
+
 
 ## CSS
 
