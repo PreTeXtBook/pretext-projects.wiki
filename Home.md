@@ -4,7 +4,7 @@ A partially ordered list of planned enhancements, intended as a guide to the dev
 
 Within the subheadings of "High priority" and "Next level", the individual items are unordered.
 
-The subheading "Event horizon" means that, given the currently available resources, it is unlikely those features will ever be implemented, due to the rate of arrival of higher priority requests.  The event horizon will move if more development resources become available.
+The subheading "Event horizon" means that, given the currently available resources, it may be a long time until those features will be implemented, due to the rate of arrival of higher priority requests.  The event horizon will move if more development resources become available.
 
 
 ## Community
