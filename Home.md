@@ -57,6 +57,8 @@ Allow AsciiMath in document source.
 Determine proper markup for bibliographic entries, and then implement it.
 (Step 1: propose a set of tags.  Step 2: someone (maybe someone else) writes the XSL.)
 
+Make "units" work in math.
+
 ## Javascript
 
 ### High priority
