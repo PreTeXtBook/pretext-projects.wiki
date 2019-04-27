@@ -22,7 +22,7 @@ Have some authors write Instructor Guides, and figure out if/how to integrate wi
 
 ### Next level
 
-Start writing a Developers' Guide:  https://github.com/rbeezer/mathbook/issues/1002
+Continue writing the Developers' Guide, including items mentioned in this issue: https://github.com/rbeezer/mathbook/issues/1002
 
 LaTeX styling options and documentation for how to use them.
 
