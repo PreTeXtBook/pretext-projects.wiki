@@ -18,13 +18,13 @@ https://github.com/rbeezer/mathbook/tree/dev/examples/showcase
 
 Make a turnkey script for producing the skeleton of a new project. Perhaps something that asks you for a project name, your name and info, chapter names, section names, and a copyright blurb. And then it makes all the files for such a project with open and close tags in places, and has already filled out other things like xml:id's for the chapters and so on. 
 
-Have some authors write Instructor Guides, and figure out if/how to integrate with the instructor version.  Asides in the margin?  Also write a generic Instructor Guide that explains how to use the features common to most PreTeXt textbooks.
+Have some authors write Instructor Guides, and figure out if/how to integrate with the instructor version.  Asides in the margin?
 
 ### Next level
 
 Continue writing the Developers' Guide, including items mentioned in this issue: https://github.com/rbeezer/mathbook/issues/1002
 
-Write an Instructor's Guide (generic, about PreTeXt features, which can be integrated into the specific Instructor's Guides mentioned below) and a brief Student Guide (generic, about PreTeXt features).
+Write an Instructor's Guide (generic, about PreTeXt features, which can be integrated into the specific Instructor's Guides) and a brief Student Guide (generic, about PreTeXt features).
 
 LaTeX styling options and documentation for how to use them.
 
