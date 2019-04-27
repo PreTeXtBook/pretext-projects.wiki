@@ -24,6 +24,8 @@ Have some authors write Instructor Guides, and figure out if/how to integrate wi
 
 Continue writing the Developers' Guide, including items mentioned in this issue: https://github.com/rbeezer/mathbook/issues/1002
 
+Write an Instructor's Guide (generic, about PreTeXt features, which can be integrated into the specific Instructor's Guides mentioned below) and a brief Student Guide (generic, about PreTeXt features).
+
 LaTeX styling options and documentation for how to use them.
 
 Get PreTeXt working in TeXShop.
