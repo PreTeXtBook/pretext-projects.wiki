@@ -36,6 +36,7 @@ Finish the MathbookXML to PreTeXt renaming, and move the repository to the PreTe
 
 Introduce new useful environments.  "Worksheet" could use more attention.
 If "syllabus" or "conference" existed, then some people would use those.
+A "schedule" and "participantlist" would be part of a "conference".
 Surely there are other examples.
 
 ## Core features
