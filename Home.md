@@ -20,6 +20,8 @@ Make a turnkey script for producing the skeleton of a new project. Perhaps somet
 
 Have some authors write Instructor Guides, and figure out if/how to integrate with the instructor version.  Asides in the margin?
 
+Output to ePub, Kindle, braille, what else?
+
 ### Next level
 
 Continue writing the Developers' Guide, including items mentioned in this issue: https://github.com/rbeezer/mathbook/issues/1002
@@ -29,8 +31,6 @@ Write an Instructor's Guide (generic, about PreTeXt features, which can be integ
 LaTeX styling options and documentation for how to use them.
 
 Get PreTeXt working in TeXShop.
-
-Output to ePub, Kindle, what else?
 
 ### Event horizon
 
