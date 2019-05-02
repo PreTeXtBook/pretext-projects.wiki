@@ -30,6 +30,8 @@ LaTeX styling options and documentation for how to use them.
 
 Get PreTeXt working in TeXShop.
 
+Output to ePub, Kindle, what else?
+
 ### Event horizon
 
 Finish the MathbookXML to PreTeXt renaming, and move the repository to the PreTeXtBook organization.
@@ -55,6 +57,8 @@ GeoGebra within WeBWorK.
 Have WeBWorK (and GeoGebra and other applications) as static (or image) and then loaded when selected by the user.  (Important because of server and browser load.)
 
 Make knowls more accessible  https://github.com/rbeezer/mathbook/issues/1024
+
+Fix other known accessibility issues
 
 Allow AsciiMath in document source.
 
