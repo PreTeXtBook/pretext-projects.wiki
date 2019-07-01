@@ -41,6 +41,8 @@ If "syllabus" or "conference" existed, then some people would use those.
 A "schedule" and "participantlist" would be part of a "conference".
 Surely there are other examples.
 
+Make the HTML output usable when offline.
+
 ## Core features
 
 ### High priority
