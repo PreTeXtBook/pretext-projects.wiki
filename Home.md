@@ -55,6 +55,8 @@ Divisional structuring within an "exercises". By topic, by difficulty level, by 
 
 GeoGebra within WeBWorK.
 
+MathJax3
+
 ### Next level
 Have WeBWorK (and GeoGebra and other applications) as static (or image) and then loaded when selected by the user.  (Important because of server and browser load.)
 
