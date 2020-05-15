@@ -109,3 +109,9 @@ Put back the missing colors, and make it easy to select the color scheme.
 ###  Next level
 
 Make new style options for HTML (requires previous item).
+
+# things to consider
+
+sbs figures with different heights but aligned captions (short table vertically centered, next to tall image)
+
+change HTML structure for videos, to making them browser-width words better
