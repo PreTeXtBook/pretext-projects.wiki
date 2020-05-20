@@ -115,3 +115,5 @@ Make new style options for HTML (requires previous item).
 sbs figures with different heights but aligned captions (short table vertically centered, next to tall image)
 
 change HTML structure for videos, to making them browser-width words better
+
+asides: general principles, handle "overlapping" asides, asides in knowls.
