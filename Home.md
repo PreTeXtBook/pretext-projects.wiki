@@ -117,3 +117,5 @@ sbs figures with different heights but aligned captions (short table vertically 
 change HTML structure for videos, to making them browser-width words better
 
 asides: general principles, handle "overlapping" asides, asides in knowls.
+
+accessibility: guide for authors, standard template/statement
