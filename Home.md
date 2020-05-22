@@ -88,6 +88,8 @@ Better student interface for reading questions.
 
 Enable more features in the Instructor version (such as ?????).
 
+Better highlighting:  click off menu removes highlight (default is not to highlight?), copy to clipboard should strip html tags (so you can paste into a plain text editor (math may need special attention)), user option to disable highlighting.
+
 ### Next level
 
 Answering fill-in-the-blank directly in the HTML version.
