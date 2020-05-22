@@ -113,6 +113,8 @@ Enable drawing on the HTML, to answer questions like "draw the derivative of thi
 
 Create more basic styles, and make it easy for publishers to select them.
 
+Lists are always one-column in mobile (at least, on a narrow screen)
+
 ###  Next level
 
 Make new style options for HTML (requires previous item).
