@@ -73,6 +73,8 @@ Fix other known accessibility issues
 
 Allow AsciiMath in document source.
 
+At-the-ready computational devices: enhance GeoGebra calculator (CAS, spreadhseet mode, etc) and Sage CAS version.
+
 ### Event horizon
 
 Determine proper markup for bibliographic entries, and then implement it.
