@@ -100,6 +100,8 @@ Instructor give feedback to reading questions
 
 Refactor pretext.js and more sensibly organize the various Javascript files.
 
+Avoid line break between math and punctuation, but without putting the punctuation inside the math.
+
 ### Event horizon
 
 Allow expanding and collapsing in the TOC.
