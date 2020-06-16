@@ -117,7 +117,8 @@ Enable drawing on the HTML, to answer questions like "draw the derivative of thi
 
 Create more basic styles, and make it easy for publishers to select them.
 
-Lists are always one-column in mobile (at least, on a narrow screen)
+Lists are always one-column in mobile (at least, on a narrow screen).  More generally,
+lists use fewer columns instead of overlapping.
 
 ###  Next level
 
