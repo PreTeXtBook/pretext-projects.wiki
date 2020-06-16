@@ -86,6 +86,8 @@ Make "units" work in math.
 
 ### High priority
 
+Fix linked Sage cells
+
 Better student interface for reading questions.
 
 Enable more features in the Instructor version (such as ?????).
