@@ -96,7 +96,7 @@ Better highlighting:  click off menu removes highlight (default is not to highli
 
 ### Next level
 
-Answering fill-in-the-blank directly in the HTML version.
+Answering fill-in-the-blank directly in the HTML version.  Other types of problems (true/talse, multiple choice, match column A with Column B, Parson's problems (put phrases in the correct order).
 
 Instructor give feedback to reading questions
 
